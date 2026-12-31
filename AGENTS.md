@@ -22,5 +22,5 @@ Jekyll 4 static website for the Main Vital physiotherapy practice. Based on the 
 There are no tests or linters. Run `bundle exec jekyll build`; it must succeed. Then check the result visually with `bundle exec jekyll serve --baseurl "/"` (README › Development) on both mobile and desktop widths.
 
 ## Git & deployment
-- Every push to `main` builds and deploys to production ([.github/workflows/jekyll-docker.yml](.github/workflows/jekyll-docker.yml), scp with `rm: true`). Pull requests targeting `main` only build. Never push to `main`; work on `feature/*` branches.
+- Every push to `main` builds and deploys to production ([.github/workflows/jekyll-docker.yml](.github/workflows/jekyll-docker.yml), rsync with `--delete`). Pull requests targeting `main` only build. Never push to `main`; work on `feature/*` branches.
 - Commit messages: imperative English subject (e.g. "Add service Craniosacral-Therapie"), optionally followed by a bullet-list body.
