@@ -74,5 +74,6 @@ exclude:
   - LICENSE
   - licenses/
   - README.md
+  - AGENTS.md
   - builtatlightspeed.json
   - netlify.toml
